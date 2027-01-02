@@ -75,6 +75,7 @@ def stageLicenseAssets = tasks.register("stageLicenseAssets", StageLicenseAssets
 android {
     namespace = 'ovh.litapp.pixlit'
     compileSdk 37
+    compileSdkExtension 1
 
     defaultConfig {
         applicationId "ovh.litapp.pixlit"
