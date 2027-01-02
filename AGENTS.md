@@ -83,7 +83,7 @@ describes the **shipped** code and CI, not a plan.
 - **Gradle:** the wrapper (`gradle-9.8.1`). Always use `./gradlew`.
 - **JVM:** Java 21 source/target, compiled with the JetBrains Runtime 21 (see
   [JVM policy](#jvm-policy)).
-- **SDK levels:** `minSdk 34`, `targetSdk 37`, `compileSdk 37`.
+- **SDK levels:** `minSdk 34`, `targetSdk 37`, `compileSdk 37.1`.
 - **Variants:** one flavor dimension, `env` (`dev`, `prod`) × build types `debug`, `release` →
   `devDebug`, `devRelease`, `prodDebug`, `prodRelease`. The old `local`/`ci` distribution dimension
   is gone.
