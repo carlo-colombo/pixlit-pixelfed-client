@@ -38,6 +38,7 @@ securityCrypto = "1.1.0"
 ksp = "2.3.14" # KSP is released independently of Kotlin; this pin is verified against Kotlin 2.4.10 by the KSP build.
 
 [libraries]
+kotlin-metadata-jvm = { group = "org.jetbrains.kotlin", name = "kotlin-metadata-jvm", version.ref = "kotlin" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }

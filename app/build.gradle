@@ -246,6 +246,8 @@ dependencies {
 
     // Hilt
     implementation libs.hilt.android
+    // Keep Hilt's KSP metadata reader compatible with the Kotlin compiler version.
+    ksp libs.kotlin.metadata.jvm
     ksp libs.hilt.compiler
     implementation libs.androidx.hilt.navigation.compose
     implementation libs.androidx.hilt.work
